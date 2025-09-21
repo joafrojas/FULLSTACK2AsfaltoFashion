@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: 'Georgia', serif;
+  padding: 40px 20px;
+}
+
+.headerThug {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.headerThug h1 {
+  font-size: 28px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.headerThug p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.contenidoThug {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.imagenThug {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.05);
+}
+
+.descripcionThug {
+  font-size: 15px;
+  color: #ccc;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.videoThug video {
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}

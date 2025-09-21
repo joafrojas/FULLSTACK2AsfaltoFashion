@@ -1,0 +1,63 @@
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: 'Georgia', serif;
+  padding: 40px;
+}
+
+.navbarAsfalto {
+  background-color: #000;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.logoNav img {
+  height: 40px;
+}
+
+.menuNav {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.menuNav li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.menuNav li a:hover {
+  color: #fff;
+}
+
+.coleccionesLista {
+  margin-top: 40px;
+}
+
+.coleccionesLista h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.coleccionesLista ul {
+  list-style: none;
+  padding: 0;
+}
+
+.coleccionesLista li {
+  margin-bottom: 10px;
+}
+
+.coleccionesLista a {
+  color: #ccc;
+  text-decoration: underline;
+  font-size: 16px;
+}
+
+.coleccionesLista a:hover {
+  color: #fff;
+}

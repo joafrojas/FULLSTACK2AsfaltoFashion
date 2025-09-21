@@ -1,0 +1,71 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === CUERPO GENERAL === */
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: 'Georgia', serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+}
+
+/* === CONTENEDOR CENTRAL === */
+.contenedorCarga {
+  max-width: 400px;
+  padding: 20px;
+}
+
+/* === LOGO INSTITUCIONAL === */
+.logoCarga {
+  height: 60px;
+  margin-bottom: 20px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* === MENSAJE DE BIENVENIDA === */
+.mensaje {
+  font-size: 16px;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* === BARRA DE CARGA ANIMADA === */
+.barraCarga {
+  width: 100%;
+  height: 4px;
+  background: #444;
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.barraCarga::before {
+  content: "";
+  position: absolute;
+  width: 40%;
+  height: 100%;
+  background: #fff;
+  animation: mover 2s linear infinite;
+}
+
+/* === ANIMACIONES === */
+@keyframes mover {
+  0% { left: -40%; }
+  100% { left: 100%; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
